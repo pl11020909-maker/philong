@@ -86,7 +86,7 @@ transform:translateY(0);
 
 <div class="card">
 
-<h1>💖 TÍ EM 💖</h1>
+<h1>💖 BOSS 💖</h1>
 
 <button class="btn" onclick="showQR()">
 💳 THANH TOÁN NGAY
@@ -94,7 +94,7 @@ transform:translateY(0);
 
 <div id="boxQR">
 
-<!-- THAY QR.JPG BẰNG ẢNH QR CỦA M -->
+<!-- https://photos.app.goo.gl/AFYfWtPCKDT7sJ7NA -->
 <img src="qr.jpg">
 
 <div class="note">
