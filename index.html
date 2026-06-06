@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TÍ EM</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff5fa2,#ff9ecb);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+width:350px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+color:#ff3d8d;
+margin-bottom:20px;
+}
+
+.btn{
+background:#ff3d8d;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+#boxQR{
+display:none;
+margin-top:20px;
+animation:show .5s;
+}
+
+#boxQR img{
+width:250px;
+border-radius:10px;
+}
+
+.note{
+margin-top:15px;
+font-size:16px;
+font-weight:bold;
+color:#333;
+line-height:1.6;
+}
+
+@keyframes show{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💖 TÍ EM 💖</h1>
+
+<button class="btn" onclick="showQR()">
+💳 THANH TOÁN NGAY
+</button>
+
+<div id="boxQR">
+
+<!-- THAY QR.JPG BẰNG ẢNH QR CỦA M -->
+<img src="qr.jpg">
+
+<div class="note">
+BOOK EM NÀO GHI TÊN EM ĐÓ VÀO NỘI DUNG CHUYỂN KHOẢN
+
+<br><br>
+
+Ví dụ:
+
+<br>
+
+MaiVy
+</div>
+
+</div>
+
+</div>
+
+<script>
+function showQR(){
+document.getElementById("boxQR").style.display="block";
+}
+</script>
+
+</body>
+</html>
